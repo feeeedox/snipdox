@@ -2,7 +2,9 @@
 
 <img width="760" src="https://art.maximjsx.com/api/banner?title=Snipdox&subtitle=Share%20code%2C%20and%20the%20error%20that%20came%20with%20it&font=mono&background=0f0f1a,6366f1,4f46e5&width=1000&height=280" alt="Snipdox">
 
-**A small code sharing site built with Nuxt and PostgreSQL. Paste a snippet, add the error it throws, send the link.**
+**Snipdox is a clean, modern code sharing platform built with Nuxt (Vue) and PostgreSQL.**
+
+It allows users to share code snippets easily and optionally include error titles and details alongside the shared code.
 
 [![Nuxt](https://img.shields.io/badge/Nuxt-4-6366f1?style=flat&logo=nuxt&logoColor=white)](https://nuxt.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-database-6366f1?style=flat&logo=postgresql&logoColor=white)](database.sql)
@@ -13,9 +15,9 @@
 </div>
 
 > [!NOTE]
-> Snipdox is a hobby project, not a product. The code is rough in places, so be gentle, and pull requests are very welcome.
+> This is by no means a professional or company-ready project, it's purely a hobby project. The code quality is quite rough in many places, so please be gentle! Pull requests are very welcome 😉
 
-## What a paste can have
+## Features
 
 | | |
 |---|---|
@@ -23,8 +25,9 @@
 | Error | An optional error title and output shown next to the code |
 | Expiry | 1 hour, 1 day, 1 week or never; expired pastes are deleted every minute |
 | Privacy | Public, or private behind a password |
+| Your pastes | A list of your pastes with search and pagination; create, read and delete (editing may come later) |
 
-Sign-in is through GitHub, and only addresses on an allowlist can register. Admins get a panel for users, pastes, reports and the allowlist, and anyone can report a paste.
+Built with Nuxt 4 (Vue 3), its Nitro server and PostgreSQL. Sign-in is through GitHub OAuth, and only addresses on an allowlist can register. Admins get a panel for users, pastes, reports and the allowlist, and anyone can report a paste.
 
 ## API
 
