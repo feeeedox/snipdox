@@ -1,7 +1,11 @@
 <div align="center">
+<h1>
+  <a href="https://snipdox.fedox.ovh/" target="_blank">
+      snipdox.fedox.ovh
+  </a>
+</h1>
 
-<img width="760" src="https://art.maximjsx.com/api/banner?title=Snipdox&subtitle=Share%20code%2C%20and%20the%20error%20that%20came%20with%20it&font=mono&background=0f0f1a,6366f1,4f46e5&width=1000&height=280" alt="Snipdox">
-
+  
 **Snipdox is a clean, modern code sharing platform built with Nuxt (Vue) and PostgreSQL.**
 
 It allows users to share code snippets easily and optionally include error titles and details alongside the shared code.
@@ -10,9 +14,9 @@ It allows users to share code snippets easily and optionally include error title
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-database-6366f1?style=flat&logo=postgresql&logoColor=white)](database.sql)
 [![License](https://img.shields.io/github/license/feeeedox/snipdox?style=flat&color=4f46e5)](LICENSE)
 
-<a href="https://snipdox.fedox.ovh/"><img height="52" src="https://art.maximjsx.com/api/button?text=Open%20Snipdox&icon=arrow&color=6366f1&height=52" alt="Open Snipdox"></a>
-
 </div>
+
+---
 
 > [!NOTE]
 > This is by no means a professional or company-ready project, it's purely a hobby project. The code quality is quite rough in many places, so please be gentle! Pull requests are very welcome 😉
